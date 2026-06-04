@@ -1,4 +1,4 @@
-# 💳 Fintech Transaction Analysis Dashboard
+# 💳 Fintech Payment Analytics Dashboard
 > **An End-to-End Data Analytics Project: Microsoft Excel ➡️ SQL (BigQuery) ➡️ Python ➡️ Power BI**
 
 ---
@@ -297,7 +297,7 @@ plt.show()
 ## 💡 Key Business Insights
 
 - ✅ **High Transaction Reliability:** The platform maintains a strong **95.05% Success Rate** across **250K total transactions** — reflecting a robust and stable UPI infrastructure.
-- ⏰ **Peak Hour Surge:** Transaction activity peaks sharply around **hour 20-22 (8-10 PM)** — indicating evening hours as the dominant window for UPI activity. Operations and infrastructure scaling should prioritize this window.
+- ⏰ **Peak Hour Surge:** Transaction activity peaks sharply between **19:00 - 21:00 (7 - 9 PM)**, indicating evening hours as the dominant window for UPI activity. Infrastructure scaling and operational monitoring should heavily prioritize this window to maintain platform stability.
 - 🏪 **Merchant Dominance:** **Grocery and Food** categories collectively dominate transaction volume — signaling strong everyday consumer spending patterns on the platform.
 - 🌍 **Geographic Concentration:** **Maharashtra** leads all states in total transaction amount, followed closely by **Uttar Pradesh** and **Karnataka** — making these three states the core revenue markets.
 - 📱 **Android Dominance:** **75.11% of transactions** are conducted via Android devices — highlighting Android as the primary platform that should be prioritized for UX optimization and feature rollout.
@@ -306,7 +306,7 @@ plt.show()
 
 ## 🎯 Strategic Recommendations
 
-- **Scale Infrastructure at Peak Hours** — Deploy auto-scaling resources during 8-10 PM windows to prevent transaction failures during peak load periods.
+- **Scale Infrastructure at Peak Hours** — Automatically deploy additional cloud computing/server resources during the 7 - 9 PM peak window to effectively prevent system latency or transaction processing failures under heavy loads.
 - **Double Down on Grocery & Food Merchants** — Develop targeted cashback or loyalty programs for top merchant categories to increase transaction frequency and platform stickiness.
 - **Hyper-Localize to Top 3 States** — Marketing and partnership efforts should prioritize Maharashtra, Uttar Pradesh, and Karnataka while investigating lower-performing states for growth opportunities.
 
