@@ -290,7 +290,7 @@ plt.show()
 
 ## 🖥️ Dashboard Preview
 
-![Dashboard Preview](images/Fintech Transaction Analysis Dashboard.png)
+![Dashboard Preview](images/fintech_transaction_analysis_dashboard.png)
 
 ---
 
